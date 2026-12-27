@@ -4,812 +4,880 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Manual de Usuario — Olla a Presión (DSD22-5L / DSD22-7L)</title>
-  <!-- Bootstrap 5.3 CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-  <style>
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      background-color: #f8f9fa;
-      color: #212529;
-    }
-
-    .manual-header {
-      background-color: #387dd6;
-      color: #fff;
-    }
-
-    .section-card {
-      background: #ffffff;
-      border: 1px solid #dee2e6;
-      border-radius: 0.75rem;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
-    }
-
-    .section-title {
-      color: #1b4332;
-      border-bottom: 2px solid #d8f3dc;
-      padding-bottom: 0.5rem;
-      margin-bottom: 1.25rem;
-    }
-
-    .img-placeholder-box {
-      padding: 1rem;
-    }
-
-    .img-placeholder-box img {
-      max-width: 100%;
-      height: auto;
-      display: block;
-      margin: 0 auto;
-    }
-
-    .toc-link {
-      text-decoration: none;
-      color: #2d6a4f;
-    }
-
-    .toc-link:hover {
-      color: #1b4332;
-      text-decoration: underline;
-    }
-
-    .table-custom th {
-      background-color: #387dd6;
-      color: #ffffff;
-      vertical-align: middle;
-    }
-
-    .table-custom td {
-      vertical-align: middle;
-    }
-
-    .qa-question {
-      color: #387dd6;
-      font-weight: 600;
-    }
-
-    .pressure-symbol {
-      display: inline-block;
-      min-width: 2rem;
-      text-align: center;
-      font-weight: 700;
-    }
-
-    @media print {
-      body {
-        background-color: #fff;
-      }
-
-      .no-print {
-        display: none !important;
-      }
-
-      .section-card {
-        border: none;
-        box-shadow: none;
-        break-inside: avoid;
-      }
-    }
-  </style>
+  <link href="static/bootstrap.min.css" rel="stylesheet">
 </head>
-<body>
+<body class="bg-body-tertiary">
+
+  <!-- Barra de navegación -->
+  <nav class="navbar navbar-expand-lg bg-body border-bottom sticky-top d-print-none">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="#inicio">Manual de Usuario</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Mostrar menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNavegacion">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#seccion-1">Estructura</a></li>
+          <li class="nav-item"><a class="nav-link" href="#seccion-2">Seguridad</a></li>
+          <li class="nav-item"><a class="nav-link" href="#seccion-5">Modo de uso</a></li>
+          <li class="nav-item"><a class="nav-link" href="#seccion-6">Problemas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#seccion-7">Mantenimiento</a></li>
+          <li class="nav-item"><a class="nav-link" href="#seccion-8">Preguntas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#seccion-9">Tiempos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
   <!-- Encabezado principal -->
-  <header class="manual-header py-5 mb-4">
-    <div class="container">
-      <div class="row align-items-center">
+  <header class="bg-body border-bottom py-5 mb-4" id="inicio">
+    <div class="container py-2">
+      <div class="row align-items-center g-4">
         <div class="col-12 col-lg-8">
-          <p class="text-uppercase small mb-1 opacity-75">Manual de Usuario</p>
-          <h1 class="display-6 fw-bold mb-2">Olla a Presión</h1>
-          <p class="lead mb-0 opacity-90">Modelos <strong>DSD22-5L</strong> y <strong>DSD22-7L</strong> — Guía de uso, seguridad, mantenimiento y tiempos de cocción</p>
+          <p class="text-uppercase text-body-secondary small fw-semibold mb-2">Manual de Usuario</p>
+          <h1 class="display-5 fw-bold mb-3">Olla a Presión</h1>
+          <p class="lead text-body-secondary mb-0">
+            Modelos <strong>DSD22-5L</strong> y <strong>DSD22-7L</strong> — Guía de uso, seguridad, mantenimiento y tiempos de cocción.
+          </p>
         </div>
-        <div class="col-12 col-lg-4 text-lg-end mt-3 mt-lg-0">
-          <span class="badge bg-light text-dark fs-6 px-3 py-2">Norma Europea EN 12778</span>
+        <div class="col-12 col-lg-4 text-lg-end">
+          <span class="badge text-bg-secondary fs-6 fw-normal px-3 py-2">Norma Europea EN 12778</span>
         </div>
       </div>
     </div>
   </header>
 
-  <main class="container mb-5">
+  <main class="container pb-5">
 
     <!-- Índice / Contenido -->
-    <section class="section-card p-4 mb-4" id="indice">
-      <h2 class="h4 section-title">Contenido</h2>
-      <div class="row g-2">
-        <div class="col-12 col-md-6">
-          <ol class="list-unstyled mb-0">
-            <li class="mb-2"><a class="toc-link fw-semibold" href="#seccion-1">I. Diagrama de estructura y especificaciones técnicas</a></li>
-            <li class="mb-2"><a class="toc-link fw-semibold" href="#seccion-2">II. Precauciones importantes y normas de seguridad</a></li>
-            <li class="mb-2"><a class="toc-link fw-semibold" href="#seccion-3">III. Seguridad del producto</a></li>
-            <li class="mb-2"><a class="toc-link fw-semibold" href="#seccion-4">IV. Características especiales</a></li>
-            <li class="mb-2"><a class="toc-link fw-semibold" href="#seccion-5">V. Modo de uso</a></li>
-          </ol>
-        </div>
-        <div class="col-12 col-md-6">
-          <ol class="list-unstyled mb-0">
-            <li class="mb-2"><a class="toc-link fw-semibold" href="#seccion-6">VI. Solución de problemas</a></li>
-            <li class="mb-2"><a class="toc-link fw-semibold" href="#seccion-7">VII. Mantenimiento</a></li>
-            <li class="mb-2"><a class="toc-link fw-semibold" href="#seccion-8">VIII. Preguntas frecuentes</a></li>
-            <li class="mb-2"><a class="toc-link fw-semibold" href="#seccion-9">IX. Pasos y tiempos de cocción</a></li>
-          </ol>
-        </div>
+    <section class="card shadow-sm mb-4" id="indice">
+      <div class="card-header bg-body px-4 py-3">
+        <h2 class="h5 mb-0">Contenido</h2>
       </div>
-      <p class="small text-muted mt-3 mb-0">
-        Esta línea de productos está diseñada y fabricada con base en la norma europea <strong>EN 12778</strong>.
-      </p>
-    </section>
-
-    <!-- SECCIÓN I -->
-    <section class="section-card p-4 mb-4" id="seccion-1">
-      <h2 class="h4 section-title">I. Diagrama de estructura y especificaciones técnicas</h2>
-
-      <!-- Imagen Pic.1 -->
-      <div class="row g-3 my-3">
-        <div class="col-12">
-          <figure class="figure w-100 text-center img-placeholder-box mb-0">
-            <img src="pictures/1.jpg" id="pictures/1.jpg" class="img-fluid rounded border" alt="Imagen 1: Diagrama de las partes de la olla a presión">
-            <figcaption class="figure-caption mt-2">
-              <strong>Pic. 1</strong> (<code>pictures/1.jpg</code>) — Diagrama de estructura de la olla a presión
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <!-- Leyenda de partes traducidas -->
-      <div class="row g-2 mb-4">
-        <div class="col-12">
-          <div class="p-3 bg-light rounded border">
-            <h3 class="h6 fw-bold mb-2">Partes indicadas en la imagen (de arriba hacia abajo):</h3>
-            <div class="row small">
-              <div class="col-12 col-sm-6 col-lg-4">• Válvula de seguridad con pin de bloqueo</div>
-              <div class="col-12 col-sm-6 col-lg-4">• Perilla</div>
-              <div class="col-12 col-sm-6 col-lg-4">• Placa superior (cubierta)</div>
-              <div class="col-12 col-sm-6 col-lg-4">• Válvula de alivio de presión</div>
-              <div class="col-12 col-sm-6 col-lg-4">• Abrazadera de cierre</div>
-              <div class="col-12 col-sm-6 col-lg-4">• Válvula reguladora de presión</div>
-              <div class="col-12 col-sm-6 col-lg-4">• Empaque de caucho (anillo sellador)</div>
-              <div class="col-12 col-sm-6 col-lg-4">• Asa inferior (oreja)</div>
-              <div class="col-12 col-sm-6 col-lg-4">• Cuerpo de la olla</div>
+      <div class="card-body p-4">
+        <div class="row g-3">
+          <div class="col-12 col-md-6">
+            <div class="list-group list-group-flush">
+              <a class="list-group-item list-group-item-action px-3 py-2" href="#seccion-1">I. Diagrama de estructura y especificaciones técnicas</a>
+              <a class="list-group-item list-group-item-action px-3 py-2" href="#seccion-2">II. Precauciones importantes y normas de seguridad</a>
+              <a class="list-group-item list-group-item-action px-3 py-2" href="#seccion-3">III. Seguridad del producto</a>
+              <a class="list-group-item list-group-item-action px-3 py-2" href="#seccion-4">IV. Características especiales</a>
+              <a class="list-group-item list-group-item-action px-3 py-2" href="#seccion-5">V. Modo de uso</a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="list-group list-group-flush">
+              <a class="list-group-item list-group-item-action px-3 py-2" href="#seccion-6">VI. Solución de problemas</a>
+              <a class="list-group-item list-group-item-action px-3 py-2" href="#seccion-7">VII. Mantenimiento</a>
+              <a class="list-group-item list-group-item-action px-3 py-2" href="#seccion-8">VIII. Preguntas frecuentes</a>
+              <a class="list-group-item list-group-item-action px-3 py-2" href="#seccion-9">IX. Pasos y tiempos de cocción</a>
             </div>
           </div>
         </div>
+        <p class="small text-body-secondary mt-3 mb-0">
+          Esta línea de productos está diseñada y fabricada con base en la norma europea <strong>EN 12778</strong>.
+        </p>
       </div>
+    </section>
 
-      <!-- Tabla de especificaciones técnicas -->
-      <h3 class="h5 fw-bold mb-3">Especificaciones técnicas</h3>
-      <div class="table-responsive">
-        <table class="table table-bordered table-striped table-custom text-center mb-0">
-          <thead>
-            <tr>
-              <th>Referencia / Modelo</th>
-              <th>DSD22-5L</th>
-              <th>DSD22-7L</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row" class="table-light text-dark">Diámetro</th>
-              <td>Ø22 cm</td>
-              <td>Ø22 cm</td>
-            </tr>
-            <tr>
-              <th scope="row" class="table-light text-dark">Capacidad</th>
-              <td>5 L</td>
-              <td>7 L</td>
-            </tr>
-            <tr>
-              <th scope="row" class="table-light text-dark">Presión de trabajo</th>
-              <td colspan="2">P1: 60 kPa &nbsp;&nbsp;|&nbsp;&nbsp; P2: 100 kPa</td>
-            </tr>
-          </tbody>
-        </table>
+    <!-- SECCIÓN I -->
+    <section class="card shadow-sm mb-4" id="seccion-1">
+      <div class="card-header bg-body px-4 py-3">
+        <h2 class="h4 mb-0">I. Diagrama de estructura y especificaciones técnicas</h2>
+      </div>
+      <div class="card-body p-4 p-md-5">
+
+        <!-- Imagen Pic.1 -->
+        <div class="row g-4 mb-4">
+          <div class="col-12">
+            <div class="border rounded p-3 text-center">
+              <figure class="figure mb-0 w-100">
+                <img src="pictures/1.jpg" id="pictures/1.jpg" class="img-fluid rounded" alt="Imagen 1: Diagrama de las partes de la olla a presión">
+                <figcaption class="figure-caption mt-2">
+                  <strong>Pic. 1</strong> (<code>pictures/1.jpg</code>) — Diagrama de estructura de la olla a presión
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leyenda de partes -->
+        <div class="border rounded p-4 mb-4">
+          <h3 class="h6 fw-semibold mb-3">Partes indicadas en la imagen (de arriba hacia abajo):</h3>
+          <div class="row g-2">
+            <div class="col-12 col-sm-6 col-lg-4">• Válvula de seguridad con pin de bloqueo</div>
+            <div class="col-12 col-sm-6 col-lg-4">• Perilla</div>
+            <div class="col-12 col-sm-6 col-lg-4">• Placa superior (cubierta)</div>
+            <div class="col-12 col-sm-6 col-lg-4">• Válvula de alivio de presión</div>
+            <div class="col-12 col-sm-6 col-lg-4">• Abrazadera de cierre</div>
+            <div class="col-12 col-sm-6 col-lg-4">• Válvula reguladora de presión</div>
+            <div class="col-12 col-sm-6 col-lg-4">• Empaque de caucho (anillo sellador)</div>
+            <div class="col-12 col-sm-6 col-lg-4">• Asa inferior (oreja)</div>
+            <div class="col-12 col-sm-6 col-lg-4">• Cuerpo de la olla</div>
+          </div>
+        </div>
+
+        <!-- Tabla de especificaciones -->
+        <h3 class="h5 mb-3">Especificaciones técnicas</h3>
+        <div class="table-responsive">
+          <table class="table table-bordered table-striped align-middle text-center mb-0">
+            <thead class="table-light">
+              <tr>
+                <th>Referencia / Modelo</th>
+                <th>DSD22-5L</th>
+                <th>DSD22-7L</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="text-start">Diámetro</th>
+                <td>Ø22 cm</td>
+                <td>Ø22 cm</td>
+              </tr>
+              <tr>
+                <th scope="row" class="text-start">Capacidad</th>
+                <td>5 L</td>
+                <td>7 L</td>
+              </tr>
+              <tr>
+                <th scope="row" class="text-start">Presión de trabajo</th>
+                <td colspan="2">P1: 60 kPa &nbsp;|&nbsp; P2: 100 kPa</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
       </div>
     </section>
 
     <!-- SECCIÓN II -->
-    <section class="section-card p-4 mb-4" id="seccion-2">
-      <h2 class="h4 section-title">II. Precauciones importantes y normas de seguridad</h2>
-
-      <h3 class="h5 fw-bold mb-3">Precauciones importantes</h3>
-      <ol type="a" class="mb-4">
-        <li class="mb-2">Lea todas las instrucciones antes de usar la olla.</li>
-        <li class="mb-2">No permita que los niños se acerquen a la olla a presión cuando esté en uso.</li>
-        <li class="mb-2">No meta la olla a presión dentro de un horno caliente.</li>
-        <li class="mb-2">Mueva la olla a presión con extremo cuidado cuando tenga presión. No toque las superficies calientes; utilice las asas y perillas. Si es necesario, use guantes o agarraderas de protección.</li>
-        <li class="mb-2">No utilice la olla a presión para un fin distinto al que fue diseñada.</li>
-        <li class="mb-2">Este utensilio cocina bajo presión. El uso inadecuado puede causar quemaduras con vapor o líquido caliente. Asegúrese de que la olla esté bien cerrada antes de ponerla al fuego. Consulte la sección <em>Modo de uso</em>.</li>
-        <li class="mb-2">Nunca fuerce la apertura de la olla a presión. No la abra hasta asegurarse de que su presión interna haya bajado por completo. Consulte la sección <em>Modo de uso</em>.</li>
-        <li class="mb-2">Nunca use la olla a presión sin agua, ya que esto la dañaría gravemente.</li>
-        <li class="mb-2">No llene la olla más allá de <strong>2/3 de su capacidad</strong>. Cuando cocine alimentos que se expanden durante la cocción, como arroz o verduras deshidratadas, no la llene más de la <strong>mitad (1/2)</strong> de su capacidad. <em>(Ver Pic. 2)</em></li>
-      </ol>
-
-      <!-- Imagen Pic.2 -->
-      <div class="row g-3 my-3">
-        <div class="col-12">
-          <figure class="figure w-100 text-center img-placeholder-box mb-0">
-            <img src="pictures/2.jpg" id="pictures/2.jpg" class="img-fluid rounded border" alt="Imagen 2: Nivel máximo de llenado de la olla (2/3 normal y 1/2 alimentos que se expanden)">
-            <figcaption class="figure-caption mt-2">
-              <strong>Pic. 2</strong> (<code>pictures/2.jpg</code>) — Nivel máximo de llenado (2/3 para cocción normal y 1/2 para alimentos que se expanden)
-            </figcaption>
-          </figure>
-        </div>
+    <section class="card shadow-sm mb-4" id="seccion-2">
+      <div class="card-header bg-body px-4 py-3">
+        <h2 class="h4 mb-0">II. Precauciones importantes y normas de seguridad</h2>
       </div>
+      <div class="card-body p-4 p-md-5">
 
-      <ol type="a" start="10" class="mb-4">
-        <li class="mb-2">Utilice las fuentes de calor adecuadas según las instrucciones de uso.</li>
-        <li class="mb-2">Después de cocinar carnes con piel (por ejemplo, lengua de res) que puedan hincharse por efecto de la presión, no las chuce mientras la piel esté inflamada, ya que podría quemarse con el líquido caliente que salga disparado.</li>
-        <li class="mb-2">Cuando cocine alimentos espesos o de consistencia pastosa, agite suavemente la olla antes de abrir la tapa para evitar salpicaduras.</li>
-        <li class="mb-2">Antes de cada uso, verifique que las válvulas no estén obstruidas. Consulte la sección <em>Modo de uso</em>.</li>
-        <li class="mb-2">Nunca utilice la olla a presión en modo presurizado para freír alimentos (ni fritura profunda ni en poco aceite).</li>
-        <li class="mb-2">No manipule ni modifique ninguno de los sistemas de seguridad más allá de las instrucciones de mantenimiento indicadas en este manual.</li>
-        <li class="mb-2">Utilice únicamente repuestos originales del fabricante correspondientes a este modelo. En particular, use siempre el cuerpo y la tapa del mismo fabricante que sean compatibles entre sí.</li>
-        <li class="mb-2"><strong>Conserve este manual</strong> para futuras consultas.</li>
-      </ol>
+        <h3 class="h5 mb-3">Precauciones importantes</h3>
+        <ol type="a" class="mb-4 ps-4">
+          <li class="mb-2">Lea todas las instrucciones antes de usar la olla.</li>
+          <li class="mb-2">No permita que los niños se acerquen a la olla a presión cuando esté en uso.</li>
+          <li class="mb-2">No meta la olla a presión dentro de un horno caliente.</li>
+          <li class="mb-2">Mueva la olla a presión con extremo cuidado cuando tenga presión. No toque las superficies calientes; utilice las asas y perillas. Si es necesario, use guantes o agarraderas de protección.</li>
+          <li class="mb-2">No utilice la olla a presión para un fin distinto al que fue diseñada.</li>
+          <li class="mb-2">Este utensilio cocina bajo presión. El uso inadecuado puede causar quemaduras con vapor o líquido caliente. Asegúrese de que la olla esté bien cerrada antes de ponerla al fuego. Consulte la sección <em>Modo de uso</em>.</li>
+          <li class="mb-2">Nunca fuerce la apertura de la olla a presión. No la abra hasta asegurarse de que su presión interna haya bajado por completo. Consulte la sección <em>Modo de uso</em>.</li>
+          <li class="mb-2">Nunca use la olla a presión sin agua, ya que esto la dañaría gravemente.</li>
+          <li class="mb-2">No llene la olla más allá de <strong>2/3 de su capacidad</strong>. Cuando cocine alimentos que se expanden durante la cocción, como arroz o verduras deshidratadas, no la llene más de la <strong>mitad (1/2)</strong> de su capacidad. <em>(Ver Pic. 2)</em></li>
+        </ol>
 
-      <hr class="my-4">
-
-      <h3 class="h5 fw-bold mb-3">Normas de seguridad</h3>
-      <ol class="mb-0">
-        <li class="mb-2">Esta olla a presión es un utensilio de uso doméstico y no debe usarse para otros fines. Siempre debe haber una persona supervisando la cocción y mantenerla fuera del alcance de los niños.</li>
-        <li class="mb-2">Bajo presión, el punto de ebullición del líquido supera los 120 °C. Al hervir, y especialmente cuando la presión baja de forma rápida, puede salir bastante vapor y caldo.</li>
-        <li class="mb-2">No cocine alimentos que se expandan demasiado o generen mucha espuma, como mermelada de manzana, cebada perlada, algas marinas o avena, para evitar que se tape el conducto de salida de vapor.</li>
-        <li class="mb-2">Mantenga la válvula reguladora de presión, el empaque de caucho, el botón de apertura, la tapa y el cuerpo de la olla limpios y libres de residuos o grasa, tanto antes como después de usarlos.</li>
-        <li class="mb-2">Use la olla a presión sobre una estufa firme y estable. El tamaño del fogón debe coincidir con el tamaño de la base de la olla. Al cocinar en estufa de gas, la llama no debe sobrepasar las paredes de la olla <em>(Ver Pic. 3)</em>. Esta olla es apta para estufa eléctrica, vitrocerámica, estufa de gas y de inducción.</li>
-      </ol>
-
-      <!-- Imagen Pic.3 -->
-      <div class="row g-3 my-3">
-        <div class="col-12">
-          <figure class="figure w-100 text-center img-placeholder-box mb-0">
-            <img src="pictures/3.jpg" id="pictures/3.jpg" class="img-fluid rounded border" alt="Imagen 3: Tamaño adecuado del fogón y de la llama en la base de la olla">
-            <figcaption class="figure-caption mt-2">
-              <strong>Pic. 3</strong> (<code>pictures/3.jpg</code>) — La llama no debe sobresalir por los lados de la olla
-            </figcaption>
-          </figure>
+        <!-- Imagen Pic.2 -->
+        <div class="row g-4 mb-4">
+          <div class="col-12">
+            <div class="border rounded p-3 text-center">
+              <figure class="figure mb-0 w-100">
+                <img src="pictures/2.jpg" id="pictures/2.jpg" class="img-fluid rounded" alt="Imagen 2: Nivel máximo de llenado de la olla (2/3 normal y 1/2 alimentos que se expanden)">
+                <figcaption class="figure-caption mt-2">
+                  <strong>Pic. 2</strong> (<code>pictures/2.jpg</code>) — Nivel máximo de llenado (2/3 para cocción normal y 1/2 para alimentos que se expanden)
+                </figcaption>
+              </figure>
+            </div>
+          </div>
         </div>
-      </div>
 
-      <ol start="6" class="mb-0">
-        <li class="mb-2">Si sale vapor por la válvula de seguridad o el empaque de caucho se sale por la ventana de seguridad, apague la estufa de inmediato. Debe identificar y solucionar el problema antes de volver a usar la olla.</li>
-        <li class="mb-2">Tenga mucho cuidado al mover la olla con presión: llévela siempre de forma horizontal y apóyela suavemente, sin golpearla.</li>
-        <li class="mb-2">No fuerce la tapa para abrirla mientras la olla tenga presión.</li>
-        <li class="mb-2">No guarde sal, salsa de soya, líquidos alcalinos, azúcar, vinagre ni agua de vapor dentro de la olla por mucho tiempo. Límpiela y séquela cada vez después de usarla.</li>
-        <li class="mb-2">No la caliente en seco. Agregue siempre al menos <strong>1/4 de litro (250 ml)</strong> de agua cada vez que la use.</li>
-        <li class="mb-2">Está prohibido colocar cualquier objeto encima de la válvula reguladora de presión. <em>(Ver Pic. 4)</em></li>
-      </ol>
+        <ol type="a" start="10" class="mb-4 ps-4">
+          <li class="mb-2">Utilice las fuentes de calor adecuadas según las instrucciones de uso.</li>
+          <li class="mb-2">Después de cocinar carnes con piel (por ejemplo, lengua de res) que puedan hincharse por efecto de la presión, no las chuce mientras la piel esté inflamada, ya que podría quemarse con el líquido caliente que salga disparado.</li>
+          <li class="mb-2">Cuando cocine alimentos espesos o de consistencia pastosa, agite suavemente la olla antes de abrir la tapa para evitar salpicaduras.</li>
+          <li class="mb-2">Antes de cada uso, verifique que las válvulas no estén obstruidas. Consulte la sección <em>Modo de uso</em>.</li>
+          <li class="mb-2">Nunca utilice la olla a presión en modo presurizado para freír alimentos (ni fritura profunda ni en poco aceite).</li>
+          <li class="mb-2">No manipule ni modifique ninguno de los sistemas de seguridad más allá de las instrucciones de mantenimiento indicadas en este manual.</li>
+          <li class="mb-2">Utilice únicamente repuestos originales del fabricante correspondientes a este modelo. En particular, use siempre el cuerpo y la tapa del mismo fabricante que sean compatibles entre sí.</li>
+          <li class="mb-2"><strong>Conserve este manual</strong> para futuras consultas.</li>
+        </ol>
 
-      <!-- Imagen Pic.4 -->
-      <div class="row g-3 my-3">
-        <div class="col-12">
-          <figure class="figure w-100 text-center img-placeholder-box mb-0">
-            <img src="pictures/4.jpg" id="pictures/4.jpg" class="img-fluid rounded border" alt="Imagen 4: Prohibido colocar objetos sobre la válvula reguladora de presión">
-            <figcaption class="figure-caption mt-2">
-              <strong>Pic. 4</strong> (<code>pictures/4.jpg</code>) — No coloque peso ni objetos sobre la válvula reguladora de presión
-            </figcaption>
-          </figure>
+        <hr class="my-5">
+
+        <h3 class="h5 mb-3">Normas de seguridad</h3>
+        <ol class="mb-4 ps-4">
+          <li class="mb-2">Esta olla a presión es un utensilio de uso doméstico y no debe usarse para otros fines. Siempre debe haber una persona supervisando la cocción y mantenerla fuera del alcance de los niños.</li>
+          <li class="mb-2">Bajo presión, el punto de ebullición del líquido supera los 120 °C. Al hervir, y especialmente cuando la presión baja de forma rápida, puede salir bastante vapor y caldo.</li>
+          <li class="mb-2">No cocine alimentos que se expandan demasiado o generen mucha espuma, como mermelada de manzana, cebada perlada, algas marinas o avena, para evitar que se tape el conducto de salida de vapor.</li>
+          <li class="mb-2">Mantenga la válvula reguladora de presión, el empaque de caucho, el botón de apertura, la tapa y el cuerpo de la olla limpios y libres de residuos o grasa, tanto antes como después de usarlos.</li>
+          <li class="mb-2">Use la olla a presión sobre una estufa firme y estable. El tamaño del fogón debe coincidir con el tamaño de la base de la olla. Al cocinar en estufa de gas, la llama no debe sobrepasar las paredes de la olla <em>(Ver Pic. 3)</em>. Esta olla es apta para estufa eléctrica, vitrocerámica, estufa de gas y de inducción.</li>
+        </ol>
+
+        <!-- Imagen Pic.3 -->
+        <div class="row g-4 mb-4">
+          <div class="col-12">
+            <div class="border rounded p-3 text-center">
+              <figure class="figure mb-0 w-100">
+                <img src="pictures/3.jpg" id="pictures/3.jpg" class="img-fluid rounded" alt="Imagen 3: Tamaño adecuado del fogón y de la llama en la base de la olla">
+                <figcaption class="figure-caption mt-2">
+                  <strong>Pic. 3</strong> (<code>pictures/3.jpg</code>) — La llama no debe sobresalir por los lados de la olla
+                </figcaption>
+              </figure>
+            </div>
+          </div>
         </div>
+
+        <ol start="6" class="mb-4 ps-4">
+          <li class="mb-2">Si sale vapor por la válvula de seguridad o el empaque de caucho se sale por la ventana de seguridad, apague la estufa de inmediato. Debe identificar y solucionar el problema antes de volver a usar la olla.</li>
+          <li class="mb-2">Tenga mucho cuidado al mover la olla con presión: llévela siempre de forma horizontal y apóyela suavemente, sin golpearla.</li>
+          <li class="mb-2">No fuerce la tapa para abrirla mientras la olla tenga presión.</li>
+          <li class="mb-2">No guarde sal, salsa de soya, líquidos alcalinos, azúcar, vinagre ni agua de vapor dentro de la olla por mucho tiempo. Límpiela y séquela cada vez después de usarla.</li>
+          <li class="mb-2">No la caliente en seco. Agregue siempre al menos <strong>1/4 de litro (250 ml)</strong> de agua cada vez que la use.</li>
+          <li class="mb-2">Está prohibido colocar cualquier objeto encima de la válvula reguladora de presión. <em>(Ver Pic. 4)</em></li>
+        </ol>
+
+        <!-- Imagen Pic.4 -->
+        <div class="row g-4 mb-0">
+          <div class="col-12">
+            <div class="border rounded p-3 text-center">
+              <figure class="figure mb-0 w-100">
+                <img src="pictures/4.jpg" id="pictures/4.jpg" class="img-fluid rounded" alt="Imagen 4: Prohibido colocar objetos sobre la válvula reguladora de presión">
+                <figcaption class="figure-caption mt-2">
+                  <strong>Pic. 4</strong> (<code>pictures/4.jpg</code>) — No coloque peso ni objetos sobre la válvula reguladora de presión
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
     <!-- SECCIÓN III -->
-    <section class="section-card p-4 mb-4" id="seccion-3">
-      <h2 class="h4 section-title">III. Seguridad del producto</h2>
-      <p>
-        Para que usted cocine con total tranquilidad, esta olla cuenta con un sistema de seguridad múltiple:
-      </p>
-      <ul>
-        <li class="mb-2">El dispositivo de bloqueo impide que la tapa se abra de forma insegura y garantiza un cierre correcto.</li>
-        <li class="mb-2">Sus <strong>cuatro dispositivos de seguridad</strong> aseguran un uso confiable:</li>
-      </ul>
-
-      <ol class="mb-3">
-        <li class="mb-2"><strong>Válvula reguladora de presión:</strong> cuando la presión interna alcanza el rango normal de trabajo, libera automáticamente el exceso de vapor.</li>
-        <li class="mb-2"><strong>Pin de bloqueo:</strong> sube cuando la presión alcanza hasta 4 kPa e impide que la olla se abra. Si la tapa no está bien cerrada, no subirá y la olla no podrá tomar presión.
-          <ul class="mt-2">
-            <li><strong>2.1 Válvula de seguridad:</strong> libera el vapor por este punto si la válvula reguladora de presión se obstruye.</li>
-          </ul>
-        </li>
-        <li class="mb-2"><strong>Válvula de alivio de presión:</strong> en caso de que ni la válvula reguladora ni la válvula de seguridad funcionen, esta válvula libera el vapor.</li>
-      </ol>
-
-      <div class="alert alert-info mb-3" role="alert">
-        La válvula de seguridad y la válvula de alivio de presión existen exclusivamente para garantizar su seguridad.
+    <section class="card shadow-sm mb-4" id="seccion-3">
+      <div class="card-header bg-body px-4 py-3">
+        <h2 class="h4 mb-0">III. Seguridad del producto</h2>
       </div>
+      <div class="card-body p-4 p-md-5">
 
-      <!-- Imagen Pic.5 -->
-      <div class="row g-3 my-3">
-        <div class="col-12">
-          <figure class="figure w-100 text-center img-placeholder-box mb-0">
-            <img src="pictures/5.jpg" id="pictures/5.jpg" class="img-fluid rounded border" alt="Imagen 5: Ubicación de los dispositivos de seguridad (1, 2 y 3) en la tapa">
-            <figcaption class="figure-caption mt-2">
-              <strong>Pic. 5</strong> (<code>pictures/5.jpg</code>) — Ubicación de los dispositivos de seguridad en la tapa (1, 2 y 3)
-            </figcaption>
-          </figure>
+        <p class="mb-3">
+          Para que usted cocine con total tranquilidad, esta olla cuenta con un sistema de seguridad múltiple:
+        </p>
+        <ul class="mb-4 ps-4">
+          <li class="mb-2">El dispositivo de bloqueo impide que la tapa se abra de forma insegura y garantiza un cierre correcto.</li>
+          <li>Sus <strong>cuatro dispositivos de seguridad</strong> aseguran un uso confiable:</li>
+        </ul>
+
+        <ol class="mb-4 ps-4">
+          <li class="mb-2"><strong>Válvula reguladora de presión:</strong> cuando la presión interna alcanza el rango normal de trabajo, libera automáticamente el exceso de vapor.</li>
+          <li class="mb-2"><strong>Pin de bloqueo:</strong> sube cuando la presión alcanza hasta 4 kPa e impide que la olla se abra. Si la tapa no está bien cerrada, no subirá y la olla no podrá tomar presión.
+            <ul class="mt-2">
+              <li><strong>2.1 Válvula de seguridad:</strong> libera el vapor por este punto si la válvula reguladora de presión se obstruye.</li>
+            </ul>
+          </li>
+          <li class="mb-2"><strong>Válvula de alivio de presión:</strong> en caso de que ni la válvula reguladora ni la válvula de seguridad funcionen, esta válvula libera el vapor.</li>
+        </ol>
+
+        <div class="alert alert-info mb-4" role="alert">
+          La válvula de seguridad y la válvula de alivio de presión existen exclusivamente para garantizar su seguridad.
         </div>
+
+        <!-- Imagen Pic.5 -->
+        <div class="row g-4 mb-0">
+          <div class="col-12">
+            <div class="border rounded p-3 text-center">
+              <figure class="figure mb-0 w-100">
+                <img src="pictures/5.jpg" id="pictures/5.jpg" class="img-fluid rounded" alt="Imagen 5: Ubicación de los dispositivos de seguridad (1, 2 y 3) en la tapa">
+                <figcaption class="figure-caption mt-2">
+                  <strong>Pic. 5</strong> (<code>pictures/5.jpg</code>) — Ubicación de los dispositivos de seguridad en la tapa (1, 2 y 3)
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
     <!-- SECCIÓN IV -->
-    <section class="section-card p-4 mb-4" id="seccion-4">
-      <h2 class="h4 section-title">IV. Características especiales</h2>
-      <ol class="mb-4">
-        <li class="mb-2">El fondo tipo sándwich (triple capa) está fabricado mediante prensado por fricción, lo que permite una distribución uniforme del calor.</li>
-        <li class="mb-2">Incorpora una válvula reguladora de presión ajustable que facilita regular la presión de trabajo de manera muy sencilla.</li>
-      </ol>
+    <section class="card shadow-sm mb-4" id="seccion-4">
+      <div class="card-header bg-body px-4 py-3">
+        <h2 class="h4 mb-0">IV. Características especiales</h2>
+      </div>
+      <div class="card-body p-4 p-md-5">
 
-      <h3 class="h6 fw-bold mb-3">Posiciones de la válvula reguladora de presión según la función</h3>
-      <p class="small text-muted mb-3">
-        En la ilustración se muestra la válvula ubicada en la posición de presión baja (I).
-      </p>
+        <ol class="mb-4 ps-4">
+          <li class="mb-2">El fondo tipo sándwich (triple capa) está fabricado mediante prensado por fricción, lo que permite una distribución uniforme del calor.</li>
+          <li class="mb-2">Incorpora una válvula reguladora de presión ajustable que facilita regular la presión de trabajo de manera muy sencilla.</li>
+        </ol>
 
-      <div class="row g-3 align-items-center">
-        <div class="col-12 col-md-6">
-          <ul class="list-group">
-            <li class="list-group-item d-flex align-items-center gap-3">
-              <span class="badge bg-secondary fs-6">Vapor</span>
-              <span><strong>POSICIÓN DE LIBERACIÓN RÁPIDA</strong></span>
-            </li>
-            <li class="list-group-item d-flex align-items-center gap-3">
-              <span class="badge bg-success fs-6 pressure-symbol">I</span>
-              <span><strong>PRESIÓN DE TRABAJO BAJA</strong> (60 kPa)</span>
-            </li>
-            <li class="list-group-item d-flex align-items-center gap-3">
-              <span class="badge bg-danger fs-6 pressure-symbol">II</span>
-              <span><strong>PRESIÓN DE TRABAJO ALTA</strong> (100 kPa)</span>
-            </li>
-          </ul>
+        <h3 class="h5 mb-2">Posiciones de la válvula reguladora de presión según la función</h3>
+        <p class="text-body-secondary mb-4">
+          En la ilustración se muestra la válvula ubicada en la posición de presión baja (I).
+        </p>
+
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-md-6">
+            <ul class="list-group">
+              <li class="list-group-item d-flex align-items-center gap-3 p-3">
+                <span class="badge text-bg-secondary fs-6">Vapor</span>
+                <span><strong>Posición de liberación rápida</strong></span>
+              </li>
+              <li class="list-group-item d-flex align-items-center gap-3 p-3">
+                <span class="badge text-bg-success fs-6 px-3">I</span>
+                <span><strong>Presión de trabajo baja</strong> (60 kPa)</span>
+              </li>
+              <li class="list-group-item d-flex align-items-center gap-3 p-3">
+                <span class="badge text-bg-danger fs-6 px-3">II</span>
+                <span><strong>Presión de trabajo alta</strong> (100 kPa)</span>
+              </li>
+            </ul>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="border rounded p-3 text-center">
+              <figure class="figure mb-0 w-100">
+                <img src="pictures/6.jpg" id="pictures/6.jpg" class="img-fluid rounded" alt="Imagen 6: Posiciones de la válvula reguladora de presión (liberación rápida, I y II)">
+                <figcaption class="figure-caption mt-2">
+                  <strong>Pic. 6</strong> (<code>pictures/6.jpg</code>) — Selector de posiciones de la válvula reguladora
+                </figcaption>
+              </figure>
+            </div>
+          </div>
         </div>
-        <div class="col-12 col-md-6">
-          <figure class="figure w-100 text-center img-placeholder-box mb-0">
-            <img src="pictures/6.jpg" id="pictures/6.jpg" class="img-fluid rounded border" alt="Imagen 6: Posiciones de la válvula reguladora de presión (liberación rápida, I y II)">
-            <figcaption class="figure-caption mt-2">
-              <strong>Pic. 6</strong> (<code>pictures/6.jpg</code>) — Selector de posiciones de la válvula reguladora
-            </figcaption>
-          </figure>
-        </div>
+
       </div>
     </section>
 
     <!-- SECCIÓN V -->
-    <section class="section-card p-4 mb-4" id="seccion-5">
-      <h2 class="h4 section-title">V. Modo de uso</h2>
-
-      <div class="alert alert-warning mb-4" role="alert">
-        <strong>Antes del primer uso:</strong> lave bien la olla a presión, llénela con agua y póngala a hervir durante media hora para eliminar posibles olores de fábrica.
+    <section class="card shadow-sm mb-4" id="seccion-5">
+      <div class="card-header bg-body px-4 py-3">
+        <h2 class="h4 mb-0">V. Modo de uso</h2>
       </div>
+      <div class="card-body p-4 p-md-5">
 
-      <!-- Paso 1 -->
-      <h3 class="h5 fw-bold mb-2">1. Revisión previa</h3>
-      <p>
-        Antes de usar la olla, asegúrese de que el orificio de la válvula de seguridad y el conducto de salida de vapor estén despejados. Si alguno está tapado, límpielo con una aguja o alambre limpiador <em>(Ver Pic. 7)</em>. Observe a contraluz si el conducto de salida de vapor está obstruido o no.
-      </p>
-
-      <!-- Imágenes Pic.7 y Pic.8 lado a lado en grid -->
-      <div class="row g-3 my-3">
-        <div class="col-12 col-md-6">
-          <figure class="figure w-100 text-center img-placeholder-box mb-0">
-            <img src="pictures/7.jpg" id="pictures/7.jpg" class="img-fluid rounded border" alt="Imagen 7: Verificación visual del conducto de salida de vapor">
-            <figcaption class="figure-caption mt-2">
-              <strong>Pic. 7</strong> (<code>pictures/7.jpg</code>) — Verificar que el conducto de salida de vapor esté despejado
-            </figcaption>
-          </figure>
+        <div class="alert alert-warning mb-4" role="alert">
+          <strong>Antes del primer uso:</strong> lave bien la olla a presión, llénela con agua y póngala a hervir durante media hora para eliminar posibles olores de fábrica.
         </div>
-        <div class="col-12 col-md-6">
-          <figure class="figure w-100 text-center img-placeholder-box mb-0">
-            <img src="pictures/8.jpg" id="pictures/8.jpg" class="img-fluid rounded border" alt="Imagen 8: Presionar la válvula de seguridad para comprobar que funcione correctamente">
-            <figcaption class="figure-caption mt-2">
-              <strong>Pic. 8</strong> (<code>pictures/8.jpg</code>) — Presionar la válvula de seguridad para comprobar su funcionamiento
-            </figcaption>
-          </figure>
+
+        <!-- Paso 1 -->
+        <h3 class="h5 mb-2">1. Revisión previa</h3>
+        <p class="mb-4">
+          Antes de usar la olla, asegúrese de que el orificio de la válvula de seguridad y el conducto de salida de vapor estén despejados. Si alguno está tapado, límpielo con una aguja o alambre limpiador <em>(Ver Pic. 7)</em>. Observe a contraluz si el conducto de salida de vapor está obstruido o no.
+        </p>
+
+        <!-- Imágenes Pic.7 y Pic.8 lado a lado en grid -->
+        <div class="row g-4 mb-4">
+          <div class="col-12 col-md-6">
+            <div class="border rounded p-3 text-center h-100">
+              <figure class="figure mb-0 w-100">
+                <img src="pictures/7.jpg" id="pictures/7.jpg" class="img-fluid rounded" alt="Imagen 7: Verificación visual del conducto de salida de vapor">
+                <figcaption class="figure-caption mt-2">
+                  <strong>Pic. 7</strong> (<code>pictures/7.jpg</code>) — Verificar que el conducto de salida de vapor esté despejado
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="border rounded p-3 text-center h-100">
+              <figure class="figure mb-0 w-100">
+                <img src="pictures/8.jpg" id="pictures/8.jpg" class="img-fluid rounded" alt="Imagen 8: Presionar la válvula de seguridad para comprobar que funcione correctamente">
+                <figcaption class="figure-caption mt-2">
+                  <strong>Pic. 8</strong> (<code>pictures/8.jpg</code>) — Presionar la válvula de seguridad para comprobar su funcionamiento
+                </figcaption>
+              </figure>
+            </div>
+          </div>
         </div>
-      </div>
 
-      <p class="mb-4">Presione la válvula de seguridad con el dedo para asegurarse de que se mueva y funcione con normalidad <em>(Ver Pic. 8)</em>.</p>
+        <p class="mb-5">
+          Presione la válvula de seguridad con el dedo para asegurarse de que se mueva y funcione con normalidad <em>(Ver Pic. 8)</em>.
+        </p>
 
-      <!-- Paso 2 -->
-      <h3 class="h5 fw-bold mb-2">2. Cierre de la tapa</h3>
-      <p>
-        Cierre la tapa siguiendo las ilustraciones <strong>A</strong> y <strong>B</strong> <em>(Ver Pic. 9)</em>. Al cerrarla, presione ligeramente y gire hasta la posición <strong>A (CERRAR)</strong>; escuchará un claro sonido de encaje (<em>«clic»</em> o <em>«ca»</em>).
-      </p>
+        <!-- Paso 2 -->
+        <h3 class="h5 mb-2">2. Cierre de la tapa</h3>
+        <p class="mb-4">
+          Cierre la tapa siguiendo las ilustraciones <strong>A</strong> y <strong>B</strong> <em>(Ver Pic. 9)</em>. Al cerrarla, presione ligeramente y gire hasta la posición <strong>A (CERRAR)</strong>; escuchará un claro sonido de encaje (<em>«clic»</em> o <em>«ca»</em>).
+        </p>
 
-      <!-- Imagen Pic.9 -->
-      <div class="row g-3 my-3">
-        <div class="col-12">
-          <figure class="figure w-100 text-center img-placeholder-box mb-0">
-            <img src="pictures/9.jpg" id="pictures/9.jpg" class="img-fluid rounded border" alt="Imagen 9: Posición A (CERRAR) y posición B (ABRIR) de la tapa">
-            <figcaption class="figure-caption mt-2">
-              <strong>Pic. 9</strong> (<code>pictures/9.jpg</code>) — A (CERRAR) y B (ABRIR)
-            </figcaption>
-          </figure>
+        <!-- Imagen Pic.9 -->
+        <div class="row g-4 mb-5">
+          <div class="col-12">
+            <div class="border rounded p-3 text-center">
+              <figure class="figure mb-0 w-100">
+                <img src="pictures/9.jpg" id="pictures/9.jpg" class="img-fluid rounded" alt="Imagen 9: Posición A (CERRAR) y posición B (ABRIR) de la tapa">
+                <figcaption class="figure-caption mt-2">
+                  <strong>Pic. 9</strong> (<code>pictures/9.jpg</code>) — A (CERRAR) y B (ABRIR)
+                </figcaption>
+              </figure>
+            </div>
+          </div>
         </div>
-      </div>
 
-      <!-- Paso 3 -->
-      <h3 class="h5 fw-bold mt-4 mb-2">3. Ajuste de la presión de trabajo</h3>
-      <p class="mb-4">
-        Seleccione el nivel de presión (<strong>I</strong> o <strong>II</strong>) según el alimento que va a preparar. Consulte la <a href="#seccion-9" class="toc-link fw-semibold">Sección IX (Pasos y tiempos de cocción)</a>.
-      </p>
+        <!-- Paso 3 -->
+        <h3 class="h5 mb-2">3. Ajuste de la presión de trabajo</h3>
+        <p class="mb-5">
+          Seleccione el nivel de presión (<strong>I</strong> o <strong>II</strong>) según el alimento que va a preparar. Consulte la <a href="#seccion-9" class="link-primary fw-semibold">Sección IX (Pasos y tiempos de cocción)</a>.
+        </p>
 
-      <!-- Paso 4 -->
-      <h3 class="h5 fw-bold mb-2">4. Calentamiento</h3>
-      <p>
-        Para alcanzar la temperatura rápidamente, caliente a fuego alto hasta que suba el pin de bloqueo de seguridad (al principio saldrá un poco de vapor por el pin durante unos instantes). Una vez que el pin suba y la olla empiece a trabajar normalmente, no debe salir vapor por el pin; en ese momento, <strong>baje el fuego</strong>.
-      </p>
+        <!-- Paso 4 -->
+        <h3 class="h5 mb-2">4. Calentamiento</h3>
+        <p class="mb-3">
+          Para alcanzar la temperatura rápidamente, caliente a fuego alto hasta que suba el pin de bloqueo de seguridad (al principio saldrá un poco de vapor por el pin durante unos instantes). Una vez que el pin suba y la olla empiece a trabajar normalmente, no debe salir vapor por el pin; en ese momento, <strong>baje el fuego</strong>.
+        </p>
 
-      <div class="alert alert-secondary mb-4" role="alert">
-        <p class="mb-2"><strong>Precaución:</strong> el tiempo de cocción se cuenta desde el momento en que la válvula reguladora de presión empieza a liberar vapor de forma constante hasta que se apaga la estufa.</p>
-        <ul class="mb-0">
-          <li>Permanezca atento y supervise la olla mientras cocina.</li>
-          <li>Utilice únicamente las asas para levantar o mover la olla.</li>
+        <div class="alert alert-secondary mb-5" role="alert">
+          <p class="mb-2"><strong>Precaución:</strong> el tiempo de cocción se cuenta desde el momento en que la válvula reguladora de presión empieza a liberar vapor de forma constante hasta que se apaga la estufa.</p>
+          <ul class="mb-0 ps-4">
+            <li>Permanezca atento y supervise la olla mientras cocina.</li>
+            <li>Utilice únicamente las asas para levantar o mover la olla.</li>
+          </ul>
+        </div>
+
+        <!-- Paso 5 -->
+        <h3 class="h5 mb-2">5. Apagar la estufa, liberar la presión y abrir la tapa</h3>
+        <p class="mb-3">Existen dos formas de enfriar la olla después de cocinar:</p>
+        <ol class="mb-4 ps-4">
+          <li class="mb-2"><strong>Enfriamiento natural:</strong> cuando termine el tiempo de cocción, apague la estufa y deje reposar la olla hasta que la presión baje por sí sola. Cuando el pin de bloqueo haya bajado por completo, la cocción habrá terminado. Gire la perilla a la posición de apertura y retire la tapa.</li>
+          <li class="mb-2"><strong>Enfriamiento rápido:</strong> en algunas ocasiones se necesita enfriar la olla rápidamente. Colóquela sobre una superficie nivelada y deje caer agua fría lentamente sobre la olla hasta que el pin de bloqueo baje por completo <em>(Ver Pic. 10)</em>. Una vez baje el pin, ábrala de la misma forma indicada arriba.</li>
+        </ol>
+
+        <div class="alert alert-danger mb-4" role="alert">
+          <strong>Precaución:</strong> evite que entre agua dentro de la olla a través del pin de bloqueo o de la válvula reguladora de presión.
+        </div>
+
+        <!-- Imagen Pic.10 -->
+        <div class="row g-4 mb-4">
+          <div class="col-12">
+            <div class="border rounded p-3 text-center">
+              <figure class="figure mb-0 w-100">
+                <img src="pictures/10.jpg" id="pictures/10.jpg" class="img-fluid rounded" alt="Imagen 10: Enfriamiento rápido dejando correr agua fría suavemente sobre la olla">
+                <figcaption class="figure-caption mt-2">
+                  <strong>Pic. 10</strong> (<code>pictures/10.jpg</code>) — Enfriamiento rápido bajo el chorro de agua fría
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <ul class="mb-0 ps-4">
+          <li class="mb-2"><strong>No abra la tapa</strong> hasta que el pin de bloqueo haya bajado por completo.</li>
+          <li>Cuando cocine alimentos espesos (como avena, coladas o sopas espesas), agite suavemente la olla antes de abrirla para liberar burbujas y evitar salpicaduras.</li>
         </ul>
+
       </div>
-
-      <!-- Paso 5 -->
-      <h3 class="h5 fw-bold mb-2">5. Apagar la estufa, liberar la presión y abrir la tapa</h3>
-      <p>Existen dos formas de enfriar la olla después de cocinar:</p>
-      <ol class="mb-3">
-        <li class="mb-2"><strong>Enfriamiento natural:</strong> cuando termine el tiempo de cocción, apague la estufa y deje reposar la olla hasta que la presión baje por sí sola. Cuando el pin de bloqueo haya bajado por completo, la cocción habrá terminado. Gire la perilla a la posición de apertura y retire la tapa.</li>
-        <li class="mb-2"><strong>Enfriamiento rápido:</strong> en algunas ocasiones se necesita enfriar la olla rápidamente. Colóquela sobre una superficie nivelada y deje caer agua fría lentamente sobre la olla hasta que el pin de bloqueo baje por completo <em>(Ver Pic. 10)</em>. Una vez baje el pin, ábrala de la misma forma indicada arriba.</li>
-      </ol>
-
-      <div class="alert alert-danger mb-3" role="alert">
-        <strong>Precaución:</strong> evite que entre agua dentro de la olla a través del pin de bloqueo o de la válvula reguladora de presión.
-      </div>
-
-      <!-- Imagen Pic.10 -->
-      <div class="row g-3 my-3">
-        <div class="col-12">
-          <figure class="figure w-100 text-center img-placeholder-box mb-0">
-            <img src="pictures/10.jpg" id="pictures/10.jpg" class="img-fluid rounded border" alt="Imagen 10: Enfriamiento rápido dejando correr agua fría suavemente sobre la olla">
-            <figcaption class="figure-caption mt-2">
-              <strong>Pic. 10</strong> (<code>pictures/10.jpg</code>) — Enfriamiento rápido bajo el chorro de agua fría
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <ul class="mb-0">
-        <li class="mb-1"><strong>No abra la tapa</strong> hasta que el pin de bloqueo haya bajado por completo.</li>
-        <li>Cuando cocine alimentos espesos (como avena, coladas o sopas espesas), agite suavemente la olla antes de abrirla para liberar burbujas y evitar salpicaduras.</li>
-      </ul>
     </section>
 
     <!-- SECCIÓN VI -->
-    <section class="section-card p-4 mb-4" id="seccion-6">
-      <h2 class="h4 section-title">VI. Solución de problemas</h2>
-      <p>
-        Si nota cualquier comportamiento anormal, apague la estufa de inmediato, lleve la olla a una superficie nivelada y deje correr agua fría lentamente sobre ella para bajar la temperatura y la presión. Identifique la causa y aplique la solución indicada en la siguiente tabla:
-      </p>
+    <section class="card shadow-sm mb-4" id="seccion-6">
+      <div class="card-header bg-body px-4 py-3">
+        <h2 class="h4 mb-0">VI. Solución de problemas</h2>
+      </div>
+      <div class="card-body p-4 p-md-5">
 
-      <div class="table-responsive">
-        <table class="table table-bordered table-custom mb-0">
-          <thead>
-            <tr>
-              <th style="width: 30%;">Problema</th>
-              <th style="width: 35%;">Posible causa</th>
-              <th style="width: 35%;">Solución</th>
-            </tr>
-          </thead>
-          <tbody>
-            <!-- Fila 1 -->
-            <tr>
-              <td rowspan="2">
-                <p class="fw-semibold mb-2">Sale vapor por debajo de la tapa</p>
-                <div class="row g-2">
-                  <div class="col-12">
-                    <figure class="figure w-100 text-center img-placeholder-box p-2 mb-0">
-                      <img src="pictures/14.jpg" id="pictures/14.jpg" class="img-fluid rounded border" alt="Imagen 14: Fuga de vapor por debajo de la tapa">
-                      <figcaption class="figure-caption small mt-1"><code>pictures/14.jpg</code></figcaption>
-                    </figure>
+        <p class="mb-4">
+          Si nota cualquier comportamiento anormal, apague la estufa de inmediato, lleve la olla a una superficie nivelada y deje correr agua fría lentamente sobre ella para bajar la temperatura y la presión. Identifique la causa y aplique la solución indicada en la siguiente tabla:
+        </p>
+
+        <div class="table-responsive">
+          <table class="table table-bordered align-middle mb-0">
+            <thead class="table-light">
+              <tr>
+                <th scope="col">Problema</th>
+                <th scope="col">Posible causa</th>
+                <th scope="col">Solución</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td rowspan="2" class="p-3">
+                  <p class="fw-semibold mb-3">Sale vapor por debajo de la tapa</p>
+                  <div class="row g-2">
+                    <div class="col-12">
+                      <div class="border rounded p-2 text-center">
+                        <figure class="figure mb-0 w-100">
+                          <img src="pictures/14.jpg" id="pictures/14.jpg" class="img-fluid rounded" alt="Imagen 14: Fuga de vapor por debajo de la tapa">
+                          <figcaption class="figure-caption mt-1"><code>pictures/14.jpg</code></figcaption>
+                        </figure>
+                      </div>
+                    </div>
                   </div>
-                </div>
-              </td>
-              <td>1. El empaque de caucho está sucio.</td>
-              <td>1. Limpie bien el empaque de caucho, el borde de la olla y la tapa.</td>
-            </tr>
-            <tr>
-              <td>2. El empaque de caucho está viejo o desgastado.</td>
-              <td>2. Reemplace el empaque de caucho por uno nuevo.</td>
-            </tr>
-
-            <!-- Fila 2 -->
-            <tr>
-              <td><strong>La tapa no cierra bien</strong></td>
-              <td>La tapa se deformó.</td>
-              <td>Reemplace la tapa por una nueva.</td>
-            </tr>
-
-            <!-- Fila 3 -->
-            <tr>
-              <td rowspan="2">
-                <p class="fw-semibold mb-2">Sale vapor y líquido de repente por la válvula de seguridad</p>
-                <div class="row g-2">
-                  <div class="col-12">
-                    <figure class="figure w-100 text-center img-placeholder-box p-2 mb-0">
-                      <img src="pictures/15.jpg" id="pictures/15.jpg" class="img-fluid rounded border" alt="Imagen 15: Vapor y líquido saliendo por la válvula de seguridad">
-                      <figcaption class="figure-caption small mt-1"><code>pictures/15.jpg</code></figcaption>
-                    </figure>
+                </td>
+                <td class="p-3">1. El empaque de caucho está sucio.</td>
+                <td class="p-3">1. Limpie bien el empaque de caucho, el borde de la olla y la tapa.</td>
+              </tr>
+              <tr>
+                <td class="p-3">2. El empaque de caucho está viejo o desgastado.</td>
+                <td class="p-3">2. Reemplace el empaque de caucho por uno nuevo.</td>
+              </tr>
+              <tr>
+                <td class="p-3"><strong>La tapa no cierra bien</strong></td>
+                <td class="p-3">La tapa se deformó.</td>
+                <td class="p-3">Reemplace la tapa por una nueva.</td>
+              </tr>
+              <tr>
+                <td rowspan="2" class="p-3">
+                  <p class="fw-semibold mb-3">Sale vapor y líquido de repente por la válvula de seguridad</p>
+                  <div class="row g-2">
+                    <div class="col-12">
+                      <div class="border rounded p-2 text-center">
+                        <figure class="figure mb-0 w-100">
+                          <img src="pictures/15.jpg" id="pictures/15.jpg" class="img-fluid rounded" alt="Imagen 15: Vapor y líquido saliendo por la válvula de seguridad">
+                          <figcaption class="figure-caption mt-1"><code>pictures/15.jpg</code></figcaption>
+                        </figure>
+                      </div>
+                    </div>
                   </div>
-                </div>
-              </td>
-              <td>1. El conducto de salida de vapor está obstruido (se activa la función de seguridad del pin de bloqueo) o el orificio de la válvula reguladora de presión está tapado.</td>
-              <td>1. Retire la olla del fuego y destape el orificio de salida de vapor. Cuando se enfríe, retire la válvula reguladora de presión y limpie su orificio.</td>
-            </tr>
-            <tr>
-              <td>2. La válvula de seguridad dejó de funcionar correctamente.</td>
-              <td>2. Reemplace el conjunto de válvula de seguridad / pin de bloqueo.</td>
-            </tr>
-          </tbody>
-        </table>
+                </td>
+                <td class="p-3">1. El conducto de salida de vapor está obstruido (se activa la función de seguridad del pin de bloqueo) o el orificio de la válvula reguladora de presión está tapado.</td>
+                <td class="p-3">1. Retire la olla del fuego y destape el orificio de salida de vapor. Cuando se enfríe, retire la válvula reguladora de presión y limpie su orificio.</td>
+              </tr>
+              <tr>
+                <td class="p-3">2. La válvula de seguridad dejó de funcionar correctamente.</td>
+                <td class="p-3">2. Reemplace el conjunto de válvula de seguridad / pin de bloqueo.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
       </div>
     </section>
 
     <!-- SECCIÓN VII -->
-    <section class="section-card p-4 mb-4" id="seccion-7">
-      <h2 class="h4 section-title">VII. Mantenimiento</h2>
-
-      <div class="alert alert-warning mb-4" role="alert">
-        <strong>Recordatorio:</strong> antes del primer uso, lave la olla a presión, agréguele agua y hiérvala durante media hora para eliminar olores.
+    <section class="card shadow-sm mb-4" id="seccion-7">
+      <div class="card-header bg-body px-4 py-3">
+        <h2 class="h4 mb-0">VII. Mantenimiento</h2>
       </div>
+      <div class="card-body p-4 p-md-5">
 
-      <h3 class="h5 fw-bold mb-2">Mantenimiento general de la olla</h3>
-      <ul class="mb-4">
-        <li class="mb-1">Retire toda la suciedad y restos de comida.</li>
-        <li class="mb-1">Seque bien el agua y mantenga la olla seca.</li>
-        <li class="mb-1">No raspe la superficie de la olla con objetos duros o metálicos para evitar rayones y desgaste.</li>
-        <li class="mb-1">Evite dejar la olla en contacto con otros metales para prevenir corrosión electroquímica.</li>
-        <li>No guarde alimentos dentro de la olla durante largos periodos de tiempo.</li>
-      </ul>
-
-      <h3 class="h5 fw-bold mb-2">Mantenimiento del empaque de caucho <em>(Pic. 11)</em></h3>
-      <ul class="mb-3">
-        <li class="mb-1">Retire el empaque de caucho de la tapa y limpie tanto el empaque como la tapa con agua caliente o con jabón / detergente suave.</li>
-        <li class="mb-1">Seque bien el agua y conserve el empaque seco.</li>
-        <li>Vuelva a colocar el empaque en la tapa. Cuando no use la olla, guarde la tapa separada del cuerpo para evitar que el empaque se aplaste o se deforme.</li>
-      </ul>
-
-      <!-- Imagen Pic.11 -->
-      <div class="row g-3 my-3">
-        <div class="col-12">
-          <figure class="figure w-100 text-center img-placeholder-box mb-0">
-            <img src="pictures/11.jpg" id="pictures/11.jpg" class="img-fluid rounded border" alt="Imagen 11: Retiro, limpieza y colocación del empaque de caucho en la tapa">
-            <figcaption class="figure-caption mt-2">
-              <strong>Pic. 11</strong> (<code>pictures/11.jpg</code>) — Cómo retirar, limpiar y volver a colocar el empaque de caucho
-            </figcaption>
-          </figure>
+        <div class="alert alert-warning mb-4" role="alert">
+          <strong>Recordatorio:</strong> antes del primer uso, lave la olla a presión, agréguele agua y hiérvala durante media hora para eliminar olores.
         </div>
-      </div>
 
-      <h3 class="h5 fw-bold mt-4 mb-2">Limpieza de la válvula reguladora de presión, válvula de seguridad y conducto de vapor</h3>
-      <ul class="mb-3">
-        <li class="mb-1"><strong>Antes de usar:</strong> revise el conducto de salida de vapor y la válvula de seguridad. Si están tapados, destápelos con una aguja o alambre limpiador, y luego lávelos y enjuáguelos con agua.</li>
-        <li class="mb-1"><strong>Después de usar:</strong> enjuague el conducto de salida de vapor y la válvula de seguridad.</li>
-        <li><strong>Válvula reguladora de presión:</strong> retírela halándola con la mano y límpiela como se muestra en las imágenes <em>Pic. 12</em> y <em>Pic. 13</em>.</li>
-      </ul>
+        <h3 class="h5 mb-3">Mantenimiento general de la olla</h3>
+        <ul class="mb-5 ps-4">
+          <li class="mb-2">Retire toda la suciedad y restos de comida.</li>
+          <li class="mb-2">Seque bien el agua y mantenga la olla seca.</li>
+          <li class="mb-2">No raspe la superficie de la olla con objetos duros o metálicos para evitar rayones y desgaste.</li>
+          <li class="mb-2">Evite dejar la olla en contacto con otros metales para prevenir corrosión electroquímica.</li>
+          <li>No guarde alimentos dentro de la olla durante largos periodos de tiempo.</li>
+        </ul>
 
-      <!-- Imágenes Pic.12 y Pic.13 lado a lado en grid -->
-      <div class="row g-3 my-3">
-        <div class="col-12 col-md-6">
-          <figure class="figure w-100 text-center img-placeholder-box mb-0">
-            <img src="pictures/12.jpg" id="pictures/12.jpg" class="img-fluid rounded border" alt="Imagen 12: Retirar la válvula reguladora de presión con la mano">
-            <figcaption class="figure-caption mt-2">
-              <strong>Pic. 12</strong> (<code>pictures/12.jpg</code>) — Retirar la válvula reguladora de presión
-            </figcaption>
-          </figure>
+        <h3 class="h5 mb-3">Mantenimiento del empaque de caucho <em>(Pic. 11)</em></h3>
+        <ul class="mb-4 ps-4">
+          <li class="mb-2">Retire el empaque de caucho de la tapa y limpie tanto el empaque como la tapa con agua caliente o con jabón / detergente suave.</li>
+          <li class="mb-2">Seque bien el agua y conserve el empaque seco.</li>
+          <li>Vuelva a colocar el empaque en la tapa. Cuando no use la olla, guarde la tapa separada del cuerpo para evitar que el empaque se aplaste o se deforme.</li>
+        </ul>
+
+        <!-- Imagen Pic.11 -->
+        <div class="row g-4 mb-5">
+          <div class="col-12">
+            <div class="border rounded p-3 text-center">
+              <figure class="figure mb-0 w-100">
+                <img src="pictures/11.jpg" id="pictures/11.jpg" class="img-fluid rounded" alt="Imagen 11: Retiro, limpieza y colocación del empaque de caucho en la tapa">
+                <figcaption class="figure-caption mt-2">
+                  <strong>Pic. 11</strong> (<code>pictures/11.jpg</code>) — Cómo retirar, limpiar y volver a colocar el empaque de caucho
+                </figcaption>
+              </figure>
+            </div>
+          </div>
         </div>
-        <div class="col-12 col-md-6">
-          <figure class="figure w-100 text-center img-placeholder-box mb-0">
-            <img src="pictures/13.jpg" id="pictures/13.jpg" class="img-fluid rounded border" alt="Imagen 13: Lavado y limpieza de la válvula reguladora de presión con agua">
-            <figcaption class="figure-caption mt-2">
-              <strong>Pic. 13</strong> (<code>pictures/13.jpg</code>) — Limpieza de la válvula reguladora con agua
-            </figcaption>
-          </figure>
+
+        <h3 class="h5 mb-3">Limpieza de la válvula reguladora de presión, válvula de seguridad y conducto de vapor</h3>
+        <ul class="mb-4 ps-4">
+          <li class="mb-2"><strong>Antes de usar:</strong> revise el conducto de salida de vapor y la válvula de seguridad. Si están tapados, destápelos con una aguja o alambre limpiador, y luego lávelos y enjuáguelos con agua.</li>
+          <li class="mb-2"><strong>Después de usar:</strong> enjuague el conducto de salida de vapor y la válvula de seguridad.</li>
+          <li><strong>Válvula reguladora de presión:</strong> retírela halándola con la mano y límpiela como se muestra en las imágenes <em>Pic. 12</em> y <em>Pic. 13</em>.</li>
+        </ul>
+
+        <!-- Imágenes Pic.12 y Pic.13 lado a lado en grid -->
+        <div class="row g-4 mb-4">
+          <div class="col-12 col-md-6">
+            <div class="border rounded p-3 text-center h-100">
+              <figure class="figure mb-0 w-100">
+                <img src="pictures/12.jpg" id="pictures/12.jpg" class="img-fluid rounded" alt="Imagen 12: Retirar la válvula reguladora de presión con la mano">
+                <figcaption class="figure-caption mt-2">
+                  <strong>Pic. 12</strong> (<code>pictures/12.jpg</code>) — Retirar la válvula reguladora de presión
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="border rounded p-3 text-center h-100">
+              <figure class="figure mb-0 w-100">
+                <img src="pictures/13.jpg" id="pictures/13.jpg" class="img-fluid rounded" alt="Imagen 13: Lavado y limpieza de la válvula reguladora de presión con agua">
+                <figcaption class="figure-caption mt-2">
+                  <strong>Pic. 13</strong> (<code>pictures/13.jpg</code>) — Limpieza de la válvula reguladora con agua
+                </figcaption>
+              </figure>
+            </div>
+          </div>
         </div>
+
+        <ul class="mb-4 ps-4">
+          <li><strong>Válvula de seguridad y válvula de alivio de presión:</strong> enjuáguelas con agua tibia.</li>
+        </ul>
+
+        <div class="alert alert-info mb-4" role="alert">
+          <strong>Precaución:</strong> es normal si el empaque de caucho cambia de color con el uso; eso no afecta su funcionamiento. Se recomienda cambiarlo cada uno o dos años según la frecuencia de uso. Sin embargo, debe reemplazarse <strong>de inmediato</strong> si presenta daños o deformaciones. Para adquirir repuestos, comuníquese con su distribuidor o con el departamento de ventas. Nunca use repuestos genéricos o sustitutos.
+        </div>
+
+        <ul class="mb-0 ps-4">
+          <li class="mb-2"><strong>Almacenamiento:</strong> guarde el cuerpo y la tapa por separado en un lugar fresco y a la sombra.</li>
+          <li>Cualquier reparación técnica del producto debe ser realizada por personal especializado.</li>
+        </ul>
+
       </div>
-
-      <ul class="mb-3">
-        <li><strong>Válvula de seguridad y válvula de alivio de presión:</strong> enjuáguelas con agua tibia.</li>
-      </ul>
-
-      <div class="alert alert-info mb-3" role="alert">
-        <strong>Precaución:</strong> es normal si el empaque de caucho cambia de color con el uso; eso no afecta su funcionamiento. Se recomienda cambiarlo cada uno o dos años según la frecuencia de uso. Sin embargo, debe reemplazarse <strong>de inmediato</strong> si presenta daños o deformaciones. Para adquirir repuestos, comuníquese con su distribuidor o con el departamento de ventas. Nunca use repuestos genéricos o sustitutos.
-      </div>
-
-      <ul class="mb-0">
-        <li class="mb-1"><strong>Almacenamiento:</strong> guarde el cuerpo y la tapa por separado en un lugar fresco y a la sombra.</li>
-        <li>Cualquier reparación técnica del producto debe ser realizada por personal especializado.</li>
-      </ul>
     </section>
 
     <!-- SECCIÓN VIII -->
-    <section class="section-card p-4 mb-4" id="seccion-8">
-      <h2 class="h4 section-title">VIII. Preguntas frecuentes</h2>
-
-      <div class="mb-3 pb-3 border-bottom">
-        <p class="qa-question mb-1">1. ¿Cómo lograr una buena cocción en las comidas?</p>
-        <p class="mb-1">Caliente la olla a fuego alto hasta que empiece a salir vapor por la válvula reguladora de presión. En ese momento, baje el fuego de alto a bajo.</p>
-        <p class="mb-0">Al terminar, deje que la presión dentro de la olla baje de forma natural. Un fuego demasiado alto hará que el agua se evapore en exceso y que la comida se queme.</p>
+    <section class="card shadow-sm mb-4" id="seccion-8">
+      <div class="card-header bg-body px-4 py-3">
+        <h2 class="h4 mb-0">VIII. Preguntas frecuentes</h2>
       </div>
+      <div class="card-body p-4 p-md-5">
 
-      <div class="mb-3 pb-3 border-bottom">
-        <p class="qa-question mb-1">2. ¿Por qué no queda bien cocida la comida?</p>
-        <ul class="mb-0">
-          <li>Verifique si controló correctamente el tiempo de cocción.</li>
-          <li>Revise si la válvula reguladora de presión está bien colocada.</li>
-          <li>Compruebe si la llama o potencia del fogón está muy alta o muy baja.</li>
-          <li>Asegúrese de que la cantidad de agua o líquido sea la adecuada.</li>
-          <li>Verifique si la presión es normal (observe si está saliendo vapor por la válvula reguladora de presión).</li>
-        </ul>
-      </div>
+        <div class="accordion" id="preguntasFrecuentes">
 
-      <div class="mb-3 pb-3 border-bottom">
-        <p class="qa-question mb-1">3. ¿Desde qué momento se cuenta el tiempo de cocción?</p>
-        <p class="mb-0">Se empieza a contar desde el instante en que comienza a salir vapor de manera continua por la válvula reguladora de presión.</p>
-      </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                1. ¿Cómo lograr una buena cocción en las comidas?
+              </button>
+            </h3>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#preguntasFrecuentes">
+              <div class="accordion-body p-4">
+                <p class="mb-2">Caliente la olla a fuego alto hasta que empiece a salir vapor por la válvula reguladora de presión. En ese momento, baje el fuego de alto a bajo.</p>
+                <p class="mb-0">Al terminar, deje que la presión dentro de la olla baje de forma natural. Un fuego demasiado alto hará que el agua se evapore en exceso y que la comida se queme.</p>
+              </div>
+            </div>
+          </div>
 
-      <div class="mb-3 pb-3 border-bottom">
-        <p class="qa-question mb-1">4. ¿Diferentes ingredientes o tamaños de olla cambian el tiempo de cocción?</p>
-        <p class="mb-0">El volumen máximo de alimentos a cocinar no debe superar los <strong>2/3</strong> de la profundidad de la olla (para granos y legumbres, no superar <strong>1/4</strong>). La cantidad de alimento o la capacidad de la olla no modifican el tiempo de cocción indicado.</p>
-      </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                2. ¿Por qué no queda bien cocida la comida?
+              </button>
+            </h3>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#preguntasFrecuentes">
+              <div class="accordion-body p-4">
+                <ul class="mb-0 ps-4">
+                  <li class="mb-2">Verifique si controló correctamente el tiempo de cocción.</li>
+                  <li class="mb-2">Revise si la válvula reguladora de presión está bien colocada.</li>
+                  <li class="mb-2">Compruebe si la llama o potencia del fogón está muy alta o muy baja.</li>
+                  <li class="mb-2">Asegúrese de que la cantidad de agua o líquido sea la adecuada.</li>
+                  <li>Verifique si la presión es normal (observe si está saliendo vapor por la válvula reguladora de presión).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
 
-      <div class="mb-3 pb-3 border-bottom">
-        <p class="qa-question mb-1">5. ¿Por qué el arroz toma un color grisáceo?</p>
-        <p class="mb-0">Al cocinar a alta temperatura y alta presión, los aminoácidos y carbohidratos se descomponen ligeramente por el calor. Por eso, los alimentos ricos en proteínas y carbohidratos pueden tomar un tono grisáceo. Esto es totalmente inofensivo y no altera su sabor.</p>
-      </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                3. ¿Desde qué momento se cuenta el tiempo de cocción?
+              </button>
+            </h3>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#preguntasFrecuentes">
+              <div class="accordion-body p-4">
+                Se empieza a contar desde el instante en que comienza a salir vapor de manera continua por la válvula reguladora de presión.
+              </div>
+            </div>
+          </div>
 
-      <div class="mb-3 pb-3 border-bottom">
-        <p class="qa-question mb-1">6. Al calentar leche de soya con azúcar, sale por la válvula de seguridad. ¿Por qué?</p>
-        <p class="mb-0">Al calentarse, los líquidos con alto contenido de azúcar y espesor pueden salir expulsados por la válvula de seguridad debido a la alta presión del vapor. Cuando prepare este tipo de alimentos, no cocine con presión (es decir, no coloque la válvula reguladora de presión).</p>
-      </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                4. ¿Diferentes ingredientes o tamaños de olla cambian el tiempo de cocción?
+              </button>
+            </h3>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#preguntasFrecuentes">
+              <div class="accordion-body p-4">
+                El volumen máximo de alimentos a cocinar no debe superar los <strong>2/3</strong> de la profundidad de la olla (para granos y legumbres, no superar <strong>1/4</strong>). La cantidad de alimento o la capacidad de la olla no modifican el tiempo de cocción indicado.
+              </div>
+            </div>
+          </div>
 
-      <div>
-        <p class="qa-question mb-1">7. ¿Qué hacer si la olla se calienta en seco (sin agua)?</p>
-        <p class="mb-0">Apague la estufa de inmediato, retire la olla del fuego y déjela enfriar de forma natural. <strong>Nunca</strong> le eche agua fría por encima en ese estado.</p>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                5. ¿Por qué el arroz toma un color grisáceo?
+              </button>
+            </h3>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#preguntasFrecuentes">
+              <div class="accordion-body p-4">
+                Al cocinar a alta temperatura y alta presión, los aminoácidos y carbohidratos se descomponen ligeramente por el calor. Por eso, los alimentos ricos en proteínas y carbohidratos pueden tomar un tono grisáceo. Esto es totalmente inofensivo y no altera su sabor.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+                6. Al calentar leche de soya con azúcar, sale por la válvula de seguridad. ¿Por qué?
+              </button>
+            </h3>
+            <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#preguntasFrecuentes">
+              <div class="accordion-body p-4">
+                Al calentarse, los líquidos con alto contenido de azúcar y espesor pueden salir expulsados por la válvula de seguridad debido a la alta presión del vapor. Cuando prepare este tipo de alimentos, no cocine con presión (es decir, no coloque la válvula reguladora de presión).
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7" aria-expanded="false" aria-controls="faq7">
+                7. ¿Qué hacer si la olla se calienta en seco (sin agua)?
+              </button>
+            </h3>
+            <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#preguntasFrecuentes">
+              <div class="accordion-body p-4">
+                Apague la estufa de inmediato, retire la olla del fuego y déjela enfriar de forma natural. <strong>Nunca</strong> le eche agua fría por encima en ese estado.
+              </div>
+            </div>
+          </div>
+
+        </div>
+
       </div>
     </section>
 
     <!-- SECCIÓN IX -->
-    <section class="section-card p-4" id="seccion-9">
-      <h2 class="h4 section-title">IX. Pasos y tiempos de cocción</h2>
-
-      <div class="table-responsive">
-        <table class="table table-bordered table-striped table-hover table-custom text-center mb-0">
-          <thead>
-            <tr>
-              <th>Alimento</th>
-              <th>Volumen de alimento + agua</th>
-              <th>Posición de la válvula reguladora</th>
-              <th>Tiempo a fuego bajo (min)<br><small class="fw-normal">desde que sale vapor constante</small></th>
-              <th>Punto de cocción<br><small class="fw-normal">tras enfriar naturalmente</small></th>
-              <th>Observaciones</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="text-start fw-semibold">Carne de res</td>
-              <td>1/2</td>
-              <td><span class="badge bg-danger">II</span></td>
-              <td>15–20</td>
-              <td>Muy blandita</td>
-              <td>Cortada en trozos</td>
-            </tr>
-            <tr>
-              <td class="text-start fw-semibold">Chuleta</td>
-              <td>1/2</td>
-              <td><span class="badge bg-danger">II</span></td>
-              <td>8–12</td>
-              <td>La carne se desprende del hueso</td>
-              <td>Cortada en trozos</td>
-            </tr>
-            <tr>
-              <td class="text-start fw-semibold">Codillo de cerdo</td>
-              <td>1/2</td>
-              <td><span class="badge bg-danger">II</span></td>
-              <td>15–20</td>
-              <td>La carne se desprende del hueso</td>
-              <td>En corte transversal</td>
-            </tr>
-            <tr>
-              <td class="text-start fw-semibold">Pollo</td>
-              <td>1/2</td>
-              <td><span class="badge bg-danger">II</span></td>
-              <td>8–10</td>
-              <td>La carne se desprende del hueso</td>
-              <td>Pollo entero</td>
-            </tr>
-            <tr>
-              <td class="text-start fw-semibold">Pescado</td>
-              <td>1/3</td>
-              <td><span class="badge bg-danger">II</span></td>
-              <td>2–4</td>
-              <td>Bien cocido</td>
-              <td>—</td>
-            </tr>
-            <tr>
-              <td class="text-start fw-semibold">Cordero</td>
-              <td>1/2</td>
-              <td><span class="badge bg-danger">II</span></td>
-              <td>8–12</td>
-              <td>Bien cocido</td>
-              <td>—</td>
-            </tr>
-            <tr>
-              <td class="text-start fw-semibold">Envueltos de arroz (Zongzi)</td>
-              <td>2/3</td>
-              <td><span class="badge bg-danger">II</span></td>
-              <td>10–15</td>
-              <td>Bien cocido</td>
-              <td>—</td>
-            </tr>
-            <tr>
-              <td class="text-start fw-semibold">Mazorca dura (maíz viejo)</td>
-              <td>2/3</td>
-              <td><span class="badge bg-danger">II</span></td>
-              <td>5–8</td>
-              <td>Bien cocido</td>
-              <td>—</td>
-            </tr>
-            <tr>
-              <td class="text-start fw-semibold">Batata</td>
-              <td>2/3</td>
-              <td><span class="badge bg-success">I</span></td>
-              <td>6–10</td>
-              <td>Bien cocida</td>
-              <td>—</td>
-            </tr>
-            <tr>
-              <td class="text-start fw-semibold">Arroz</td>
-              <td>1/4</td>
-              <td><span class="badge bg-success">I</span></td>
-              <td>4–6</td>
-              <td>Bien cocido, buen aroma</td>
-              <td>—</td>
-            </tr>
-            <tr>
-              <td class="text-start fw-semibold">Colada / Avena espesa</td>
-              <td>1/3</td>
-              <td><span class="badge bg-success">I</span></td>
-              <td>10–15</td>
-              <td>Bien blandita / cremosa</td>
-              <td>—</td>
-            </tr>
-            <tr>
-              <td class="text-start fw-semibold">Granos / Legumbres</td>
-              <td>1/4</td>
-              <td><span class="badge bg-danger">II</span></td>
-              <td>12–16</td>
-              <td>Bien cocidos</td>
-              <td>—</td>
-            </tr>
-            <tr>
-              <td class="text-start fw-semibold">Hongo blanco (Tremella)</td>
-              <td>2/5</td>
-              <td><span class="badge bg-success">I</span></td>
-              <td>15–25</td>
-              <td>Muy blandito</td>
-              <td>—</td>
-            </tr>
-          </tbody>
-        </table>
+    <section class="card shadow-sm mb-4" id="seccion-9">
+      <div class="card-header bg-body px-4 py-3">
+        <h2 class="h4 mb-0">IX. Pasos y tiempos de cocción</h2>
       </div>
+      <div class="card-body p-4 p-md-5">
 
-      <p class="small text-muted mt-3 mb-0">
-        <strong>Nota:</strong> los tiempos anteriores son solo de referencia. Pueden variar según el tipo de alimento y las condiciones de cocción; ajústelos de acuerdo con su experiencia práctica.
-      </p>
+        <div class="table-responsive">
+          <table class="table table-bordered table-striped table-hover align-middle text-center mb-0">
+            <thead class="table-light">
+              <tr>
+                <th scope="col" class="p-3">Alimento</th>
+                <th scope="col" class="p-3">Volumen de alimento + agua</th>
+                <th scope="col" class="p-3">Posición de la válvula reguladora</th>
+                <th scope="col" class="p-3">Tiempo a fuego bajo (min)<br><small class="fw-normal text-body-secondary">desde que sale vapor constante</small></th>
+                <th scope="col" class="p-3">Punto de cocción<br><small class="fw-normal text-body-secondary">tras enfriar naturalmente</small></th>
+                <th scope="col" class="p-3">Observaciones</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="text-start fw-semibold p-3">Carne de res</td>
+                <td class="p-3">1/2</td>
+                <td class="p-3"><span class="badge text-bg-danger px-2">II</span></td>
+                <td class="p-3">15–20</td>
+                <td class="p-3">Muy blandita</td>
+                <td class="p-3">Cortada en trozos</td>
+              </tr>
+              <tr>
+                <td class="text-start fw-semibold p-3">Chuleta</td>
+                <td class="p-3">1/2</td>
+                <td class="p-3"><span class="badge text-bg-danger px-2">II</span></td>
+                <td class="p-3">8–12</td>
+                <td class="p-3">La carne se desprende del hueso</td>
+                <td class="p-3">Cortada en trozos</td>
+              </tr>
+              <tr>
+                <td class="text-start fw-semibold p-3">Codillo de cerdo</td>
+                <td class="p-3">1/2</td>
+                <td class="p-3"><span class="badge text-bg-danger px-2">II</span></td>
+                <td class="p-3">15–20</td>
+                <td class="p-3">La carne se desprende del hueso</td>
+                <td class="p-3">En corte transversal</td>
+              </tr>
+              <tr>
+                <td class="text-start fw-semibold p-3">Pollo</td>
+                <td class="p-3">1/2</td>
+                <td class="p-3"><span class="badge text-bg-danger px-2">II</span></td>
+                <td class="p-3">8–10</td>
+                <td class="p-3">La carne se desprende del hueso</td>
+                <td class="p-3">Pollo entero</td>
+              </tr>
+              <tr>
+                <td class="text-start fw-semibold p-3">Pescado</td>
+                <td class="p-3">1/3</td>
+                <td class="p-3"><span class="badge text-bg-danger px-2">II</span></td>
+                <td class="p-3">2–4</td>
+                <td class="p-3">Bien cocido</td>
+                <td class="p-3">—</td>
+              </tr>
+              <tr>
+                <td class="text-start fw-semibold p-3">Cordero</td>
+                <td class="p-3">1/2</td>
+                <td class="p-3"><span class="badge text-bg-danger px-2">II</span></td>
+                <td class="p-3">8–12</td>
+                <td class="p-3">Bien cocido</td>
+                <td class="p-3">—</td>
+              </tr>
+              <tr>
+                <td class="text-start fw-semibold p-3">Envueltos de arroz (Zongzi)</td>
+                <td class="p-3">2/3</td>
+                <td class="p-3"><span class="badge text-bg-danger px-2">II</span></td>
+                <td class="p-3">10–15</td>
+                <td class="p-3">Bien cocido</td>
+                <td class="p-3">—</td>
+              </tr>
+              <tr>
+                <td class="text-start fw-semibold p-3">Mazorca dura (maíz viejo)</td>
+                <td class="p-3">2/3</td>
+                <td class="p-3"><span class="badge text-bg-danger px-2">II</span></td>
+                <td class="p-3">5–8</td>
+                <td class="p-3">Bien cocido</td>
+                <td class="p-3">—</td>
+              </tr>
+              <tr>
+                <td class="text-start fw-semibold p-3">Batata</td>
+                <td class="p-3">2/3</td>
+                <td class="p-3"><span class="badge text-bg-success px-2">I</span></td>
+                <td class="p-3">6–10</td>
+                <td class="p-3">Bien cocida</td>
+                <td class="p-3">—</td>
+              </tr>
+              <tr>
+                <td class="text-start fw-semibold p-3">Arroz</td>
+                <td class="p-3">1/4</td>
+                <td class="p-3"><span class="badge text-bg-success px-2">I</span></td>
+                <td class="p-3">4–6</td>
+                <td class="p-3">Bien cocido, buen aroma</td>
+                <td class="p-3">—</td>
+              </tr>
+              <tr>
+                <td class="text-start fw-semibold p-3">Colada / Avena espesa</td>
+                <td class="p-3">1/3</td>
+                <td class="p-3"><span class="badge text-bg-success px-2">I</span></td>
+                <td class="p-3">10–15</td>
+                <td class="p-3">Bien blandita / cremosa</td>
+                <td class="p-3">—</td>
+              </tr>
+              <tr>
+                <td class="text-start fw-semibold p-3">Granos / Legumbres</td>
+                <td class="p-3">1/4</td>
+                <td class="p-3"><span class="badge text-bg-danger px-2">II</span></td>
+                <td class="p-3">12–16</td>
+                <td class="p-3">Bien cocidos</td>
+                <td class="p-3">—</td>
+              </tr>
+              <tr>
+                <td class="text-start fw-semibold p-3">Hongo blanco (Tremella)</td>
+                <td class="p-3">2/5</td>
+                <td class="p-3"><span class="badge text-bg-success px-2">I</span></td>
+                <td class="p-3">15–25</td>
+                <td class="p-3">Muy blandito</td>
+                <td class="p-3">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="small text-body-secondary mt-3 mb-0">
+          <strong>Nota:</strong> los tiempos anteriores son solo de referencia. Pueden variar según el tipo de alimento y las condiciones de cocción; ajústelos de acuerdo con su experiencia práctica.
+        </p>
+
+      </div>
     </section>
 
   </main>
 
-  <footer class="bg-dark text-light py-3 mt-5 no-print">
-    <div class="container text-center small opacity-75">
+  <footer class="bg-body border-top py-4 d-print-none">
+    <div class="container text-center text-body-secondary small">
       Manual de Usuario — Olla a Presión DSD22-5L / DSD22-7L &bull; Norma Europea EN 12778
     </div>
   </footer>
 
-  <!-- Bootstrap 5.3 JS Bundle -->
-  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+  <script src="static/bootstrap.bundle.min.js"></script>
 </body>
 </html>
